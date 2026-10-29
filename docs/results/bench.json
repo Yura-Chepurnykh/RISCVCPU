@@ -1,0 +1,113 @@
+{
+  "results": {
+    "coremark": {
+      "single": {
+        "status": 0,
+        "cycles": 14971324,
+        "instret": 14971324,
+        "stall_cycles": 0,
+        "flushes": 0,
+        "branches": 4581826
+      },
+      "pipe": {
+        "status": 0,
+        "cycles": 21450838,
+        "instret": 14974091,
+        "stall_cycles": 407653,
+        "flushes": 3034545,
+        "branches": 4583006
+      },
+      "pipe_bp": {
+        "status": 0,
+        "cycles": 17843012,
+        "instret": 14973643,
+        "stall_cycles": 407653,
+        "flushes": 1230856,
+        "branches": 4582820
+      }
+    },
+    "sort": {
+      "single": {
+        "status": 0,
+        "cycles": 284822,
+        "instret": 284822,
+        "stall_cycles": 0,
+        "flushes": 0,
+        "branches": 65440
+      },
+      "pipe": {
+        "status": 0,
+        "cycles": 365802,
+        "instret": 285528,
+        "stall_cycles": 32,
+        "flushes": 40119,
+        "branches": 65732
+      },
+      "pipe_bp": {
+        "status": 0,
+        "cycles": 322933,
+        "instret": 285403,
+        "stall_cycles": 32,
+        "flushes": 18747,
+        "branches": 65684
+      }
+    },
+    "matmul": {
+      "single": {
+        "status": 0,
+        "cycles": 3004391,
+        "instret": 3004391,
+        "stall_cycles": 0,
+        "flushes": 0,
+        "branches": 997881
+      },
+      "pipe": {
+        "status": 0,
+        "cycles": 4088268,
+        "instret": 3005424,
+        "stall_cycles": 36,
+        "flushes": 541402,
+        "branches": 998318
+      },
+      "pipe_bp": {
+        "status": 0,
+        "cycles": 3212145,
+        "instret": 3004975,
+        "stall_cycles": 36,
+        "flushes": 103565,
+        "branches": 998133
+      }
+    },
+    "crc32": {
+      "single": {
+        "status": 0,
+        "cycles": 351286,
+        "instret": 351286,
+        "stall_cycles": 0,
+        "flushes": 0,
+        "branches": 52408
+      },
+      "pipe": {
+        "status": 0,
+        "cycles": 447957,
+        "instret": 352014,
+        "stall_cycles": 4125,
+        "flushes": 45907,
+        "branches": 52702
+      },
+      "pipe_bp": {
+        "status": 0,
+        "cycles": 365736,
+        "instret": 351561,
+        "stall_cycles": 4125,
+        "flushes": 5023,
+        "branches": 52541
+      }
+    }
+  },
+  "clock_ps": {
+    "single": 7420.55,
+    "pipe": 6097.51,
+    "pipe_bp": 6186.73
+  }
+}

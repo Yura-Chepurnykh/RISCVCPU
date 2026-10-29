@@ -1,0 +1,28 @@
+{
+  "final": {
+    "core_single": {
+      "start": "\\g_core.u_core.pc [20]",
+      "end": "$auto$rtlil.cc:2609:MuxGate$20309",
+      "cells": 8713,
+      "area_um2": 60887.1456,
+      "flops": 1025,
+      "abc_delay_ps": 7420.55
+    },
+    "core_pipe": {
+      "start": "\\g_core.u_core.ex_fwd_b [0]",
+      "end": "$auto$rtlil.cc:2609:MuxGate$23423",
+      "cells": 8027,
+      "area_um2": 80442.1504,
+      "flops": 1563,
+      "abc_delay_ps": 6097.51
+    },
+    "core_pipe_bp": {
+      "start": "\\g_core.u_core.mem_fwd_val [0]",
+      "end": "$auto$rtlil.cc:2609:MuxGate$26717",
+      "cells": 10382,
+      "area_um2": 110768.736,
+      "flops": 2272,
+      "abc_delay_ps": 6186.73
+    }
+  }
+}
